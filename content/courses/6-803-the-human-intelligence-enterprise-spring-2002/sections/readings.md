@@ -1,8 +1,6 @@
 ---
 content_type: page
 course_id: 6-803-the-human-intelligence-enterprise-spring-2002
-hide_download: true
-hide_download_original: null
 layout: course_section
 menu:
   6-803-the-human-intelligence-enterprise-spring-2002:
@@ -21,16 +19,16 @@ Course Bibliography
 | 1 | Winston, P. "Why I am Optimistic." |
 | 2 | Turing, A. M. "Computing Machinery and Intelligence." _MIND_ (October 1950). |
 | 3 | Minsky, M. "Steps toward Artificial Intelligence." |
-| 4 | [![Buy at MIT Press](/images/mp_logo.gif)](https://mitpress.mit.edu/9780262210133) [![Buy at Amazon](/images/a_logo_17.gif)](http://www.amazon.com/exec/obidos/ASIN/0262210134#/ref=nosim/mitopencourse-20) Ullman, S. "Sequence Seeking and Counter Streams." Chapter 10 in _High Level Vision_. Cambridge, MA: MIT Press, 1996, pp. 317-358. ISBN: 9780262210133. |
+| 4 | {{% resource_link "dac72328-134f-4e88-a38f-37739e0cb5fb" "![Buy at MIT Press](/images/mp_logo.gif)" %}} {{% resource_link "1fed81da-3664-4aed-9537-e12db62a5ee8" "![Buy at Amazon](/images/a_logo_17.gif)" %}} Ullman, S. "Sequence Seeking and Counter Streams." Chapter 10 in _High Level Vision_. Cambridge, MA: MIT Press, 1996, pp. 317-358. ISBN: 9780262210133. |
 | 5 | Brooks, R. A. "Intelligence without representation." _Artificial Intelligence_ (1991): 139-159. Elsevier. |
 | 6 | Feldman, J. A., and D. H. Ballard. "Connectionist models and their properties." _Cognitive Science_ (1982): 205- 254. |
 | 7 | Marr, D. "Artificial Intelligence-a personal view." MIT Artificial Intelligence Laboratory Paper, March 1976. |
 | 8 | Minsky, M. "K-lines: A Theory of Memory." MIT Artificial Intelligence Laboratory Paper, June 1979. |
-| 9 | [![Buy at MIT Press](/images/mp_logo.gif)](https://mitpress.mit.edu/9780262210133) [![Buy at Amazon](/images/a_logo_17.gif)](http://www.amazon.com/exec/obidos/ASIN/0262210134#/ref=nosim/mitopencourse-20) Ullman, S. "Visual Cognition and Visual Routines." Chapter 9 in _High Level Vision_. Cambridge, MA: MIT Press, 1996, 263-315. ISBN: 9780262210133 |
+| 9 | {{% resource_link "dac72328-134f-4e88-a38f-37739e0cb5fb" "![Buy at MIT Press](/images/mp_logo.gif)" %}} {{% resource_link "1fed81da-3664-4aed-9537-e12db62a5ee8" "![Buy at Amazon](/images/a_logo_17.gif)" %}} Ullman, S. "Visual Cognition and Visual Routines." Chapter 9 in _High Level Vision_. Cambridge, MA: MIT Press, 1996, 263-315. ISBN: 9780262210133 |
 | 10 | Rao, S. "Visual Routines and Attention." Ph.D. Thesis, Massachusetts Institute of Technology, February 1998. |
 | 11 | Kirby, S., "Language Evolution without Natural Selection." _Edinburgh Occasional Papers in Linguistics_ (April 1998). |
 | 12 | Borchardt, G. "Causal Reconstruction." MIT Artificial Intelligence Laboratory Memo No. 1403, February 1993. |
-| 13 | [![Buy at MIT Press](/images/mp_logo.gif)](https://mitpress.mit.edu/0262100274) [![Buy at Amazon](/images/a_logo_17.gif)](http://www.amazon.com/exec/obidos/ASIN/0262100274#/ref=nosim/mitopencourse-20) Jackendoff, R. "Semantics of Spatial Expressions." Chapter 9 in [_Semantics and Cognition_](https://mitpress.mit.edu/0262100274). Cambridge, MA: MIT Press, 1983. ISBN: 0262100274. |
+| 13 | {{% resource_link "ee15cc5d-124b-4642-83ac-71f6cda7066a" "![Buy at MIT Press](/images/mp_logo.gif)" %}} {{% resource_link "a19e0c3f-ab95-4963-9e36-0a2a93bf20aa" "![Buy at Amazon](/images/a_logo_17.gif)" %}} Jackendoff, R. "Semantics of Spatial Expressions." Chapter 9 in {{% resource_link "ee15cc5d-124b-4642-83ac-71f6cda7066a" "_Semantics and Cognition_" %}}. Cambridge, MA: MIT Press, 1983. ISBN: 0262100274. |
 | 14 | Yip, K., and G. J. Sussman. "Sparse Representations for Fast, One-Shot Learning." MIT Artificial Intelligence Laboratory Paper, November 1997. |
 | 15 | Guha, R., and D. Lenat. **"**Enabling Agents to Work Together." _Communications of the ACM_ (July 1994): 127- 142. |
 | 16 | Spelke, E., P. Vishton, and C. Von Hofsten. "Object Perception, Object-directed Action, and Physical Knowledge in Infancy." Chapter 10 in _Neural and Psychological Development_. |

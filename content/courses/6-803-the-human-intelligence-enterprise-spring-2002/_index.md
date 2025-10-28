@@ -1,8 +1,6 @@
 ---
 content_type: page
 course_id: 6-803-the-human-intelligence-enterprise-spring-2002
-hide_download: true
-hide_download_original: null
 layout: course_home
 menu:
   6-803-the-human-intelligence-enterprise-spring-2002:

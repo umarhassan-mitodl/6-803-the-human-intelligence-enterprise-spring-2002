@@ -6,8 +6,6 @@ file: null
 file_location: /coursemedia/6-803-the-human-intelligence-enterprise-spring-2002/f46bf232fae416b0daf847098b2afdd0_FELDMAN.pdf
 file_size: null
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 layout: pdf
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 title: FELDMAN.pdf

@@ -6,8 +6,6 @@ file: null
 file_location: /coursemedia/6-803-the-human-intelligence-enterprise-spring-2002/87670ee219e6d9676ecfced4c9dd977f_BOWERMAN.pdf
 file_size: null
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 layout: pdf
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 title: BOWERMAN.pdf

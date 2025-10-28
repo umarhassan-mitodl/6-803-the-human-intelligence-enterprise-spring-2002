@@ -6,8 +6,6 @@ file: null
 file_location: /coursemedia/6-803-the-human-intelligence-enterprise-spring-2002/30c11075d8da8b05629c74dbff34d59a_BORCHARDT.pdf
 file_size: null
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 layout: pdf
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 title: BORCHARDT.pdf
